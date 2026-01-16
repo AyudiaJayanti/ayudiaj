@@ -4,15 +4,9 @@
 📊 Currently learning Data Science, Machine Learning, and AI  
 🚀 Passionate about building data-driven and intelligent systems  
 
-I use this GitHub as a space to learn, experiment, and document my journey in data and AI through hands-on projects.
-
 ---
 
 ## 🔍 Interests
-- Data Science & Analytics
-- Machine Learning
-- Artificial Intelligence
-- Intelligent Systems
 - Applied Technology for Real-world Problems
 
 ---
@@ -46,20 +40,8 @@ I use this GitHub as a space to learn, experiment, and document my journey in da
 ## 📂 Highlighted Projects
 > (will be updated as I learn and build more 🚧)
 
-- Data analysis & visualization projects  
-- Machine learning mini projects  
-- AI application experiments  
-
----
-
-## 🌱 Learning Philosophy
-> *Learning by doing.*  
-I believe the best way to understand data and AI is through real practice, experimentation, and continuous improvement.
-
----
 
 ## 📫 Connect with Me
-- LinkedIn: *(add your link here)*
-- Portfolio: *(optional)*
+- LinkedIn: *https://www.linkedin.com/in/ayudiajayanti/*
 
 ✨ Always open to learning, collaboration, and growth.
